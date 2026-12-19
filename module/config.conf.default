@@ -1,0 +1,9 @@
+# HyperNoHalo optional configuration
+# Copy this file to /data/adb/hyper_no_halo/config.conf and edit values (1=on, 0=off).
+# Changes take effect after a soft reboot (or force-stopping target apps for HWUI only).
+
+hwui_bloom=1
+hwui_miglass=1
+flutter_bloom=1
+flutter_icon_light=1
+debug_log=0

@@ -1,0 +1,7 @@
+id=hyper_no_halo
+name=HyperNoHalo
+version=v1.0.0
+versionCode=1
+author=AotianNeo
+description=Universal in-memory Zygisk / HyOS module to remove HyperOS liquid-glass halo strokes and icon edge highlights while keeping blur intact. Dynamically resolves Flutter symbols per OTA and device.
+updateJson=

@@ -1,0 +1,13 @@
+build/
+dist/
+stubs/
+*.zip
+*.exe
+*.o
+*.so
+*.bin
+module/bin/
+module/zygisk/
+module/cache/
+.DS_Store
+Thumbs.db
